@@ -1,0 +1,137 @@
+{
+    "app": {
+        "name": "Template React",
+        "description": "A modern full-stack application template"
+    },
+    "nav": {
+        "home": "Home",
+        "dashboard": "Dashboard",
+        "users": "Users",
+        "settings": "Settings",
+        "profile": "Profile",
+        "logout": "Logout"
+    },
+    "sidebar": {
+        "toggle": "Toggle Sidebar",
+        "collapse": "Collapse",
+        "expand": "Expand"
+    },
+    "theme": {
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System",
+        "toggle": "Toggle theme"
+    },
+    "language": {
+        "select": "Select Language",
+        "en": "English",
+        "lo": "ພາສາລາວ"
+    },
+    "auth": {
+        "login": "Login",
+        "register": "Register",
+        "logout": "Logout",
+        "email": "Email",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "name": "Name",
+        "forgotPassword": "Forgot Password?",
+        "noAccount": "Don't have an account?",
+        "hasAccount": "Already have an account?",
+        "signUp": "Sign Up",
+        "signIn": "Sign In"
+    },
+    "home": {
+        "title": "Welcome to Template React",
+        "subtitle": "A modern full-stack application template with React + GoFiber",
+        "getStarted": "Get Started",
+        "learnMore": "Learn More",
+        "features": {
+            "title": "Features",
+            "react": {
+                "title": "React 18+",
+                "description": "Built with the latest React features and TypeScript"
+            },
+            "gofiber": {
+                "title": "GoFiber Backend",
+                "description": "Fast and efficient API with GoFiber framework"
+            },
+            "mongodb": {
+                "title": "MongoDB",
+                "description": "Flexible NoSQL database for modern applications"
+            },
+            "docker": {
+                "title": "Docker Ready",
+                "description": "Containerized deployment with Docker Compose"
+            },
+            "i18n": {
+                "title": "Multi-language",
+                "description": "Built-in internationalization support"
+            },
+            "theme": {
+                "title": "Theme Toggle",
+                "description": "Light and dark mode support"
+            }
+        }
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "welcome": "Welcome back",
+        "stats": {
+            "users": "Total Users",
+            "revenue": "Revenue",
+            "orders": "Orders",
+            "growth": "Growth"
+        }
+    },
+    "users": {
+        "title": "Users",
+        "add": "Add User",
+        "edit": "Edit User",
+        "delete": "Delete User",
+        "search": "Search users...",
+        "noUsers": "No users found",
+        "columns": {
+            "name": "Name",
+            "email": "Email",
+            "role": "Role",
+            "status": "Status",
+            "actions": "Actions"
+        }
+    },
+    "settings": {
+        "title": "Settings",
+        "general": "General",
+        "appearance": "Appearance",
+        "language": "Language",
+        "notifications": "Notifications",
+        "security": "Security"
+    },
+    "common": {
+        "loading": "Loading...",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "create": "Create",
+        "search": "Search",
+        "filter": "Filter",
+        "export": "Export",
+        "import": "Import",
+        "actions": "Actions",
+        "confirm": "Confirm",
+        "success": "Success",
+        "error": "Error",
+        "warning": "Warning",
+        "info": "Info"
+    },
+    "errors": {
+        "required": "This field is required",
+        "invalidEmail": "Please enter a valid email",
+        "minLength": "Must be at least {{min}} characters",
+        "maxLength": "Must be at most {{max}} characters",
+        "passwordMismatch": "Passwords do not match",
+        "somethingWentWrong": "Something went wrong",
+        "networkError": "Network error. Please try again."
+    }
+}

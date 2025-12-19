@@ -1,0 +1,38 @@
+{
+    "name": "template-react",
+    "version": "1.0.0",
+    "description": "Full-stack React + GoFiber template with MongoDB",
+    "private": true,
+    "workspaces": [
+        "frontend"
+    ],
+    "scripts": {
+        "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+        "dev:frontend": "cd frontend && npm run dev",
+        "dev:backend": "cd backend && go run cmd/server/main.go",
+        "build": "npm run build:frontend && npm run build:backend",
+        "build:frontend": "cd frontend && npm run build",
+        "build:backend": "cd backend && go build -o bin/server ./cmd/server",
+        "test": "npm run test:frontend && npm run test:backend",
+        "test:frontend": "cd frontend && npm run test",
+        "test:backend": "cd backend && go test ./...",
+        "docker:dev": "docker-compose up -d",
+        "docker:prod": "docker-compose -f docker-compose.prod.yml up -d --build",
+        "docker:down": "docker-compose down"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/maithaen/template-react.git"
+    },
+    "author": "maithaen",
+    "license": "MIT",
+    "keywords": [
+        "react",
+        "typescript",
+        "gofiber",
+        "mongodb",
+        "docker",
+        "template",
+        "fullstack"
+    ]
+}

@@ -1,0 +1,137 @@
+{
+    "app": {
+        "name": "ແມ່ແບບ React",
+        "description": "ແມ່ແບບແອັບພລິເຄຊັນ full-stack ທັນສະໄໝ"
+    },
+    "nav": {
+        "home": "ໜ້າຫຼັກ",
+        "dashboard": "ແຜງຄວບຄຸມ",
+        "users": "ຜູ້ໃຊ້",
+        "settings": "ການຕັ້ງຄ່າ",
+        "profile": "ໂປຣໄຟລ໌",
+        "logout": "ອອກຈາກລະບົບ"
+    },
+    "sidebar": {
+        "toggle": "ປ່ຽນແຖບດ້ານຂ້າງ",
+        "collapse": "ຫຍໍ້",
+        "expand": "ຂະຫຍາຍ"
+    },
+    "theme": {
+        "light": "ສະຫວ່າງ",
+        "dark": "ມືດ",
+        "system": "ລະບົບ",
+        "toggle": "ປ່ຽນຮູບແບບ"
+    },
+    "language": {
+        "select": "ເລືອກພາສາ",
+        "en": "English",
+        "lo": "ພາສາລາວ"
+    },
+    "auth": {
+        "login": "ເຂົ້າສູ່ລະບົບ",
+        "register": "ລົງທະບຽນ",
+        "logout": "ອອກຈາກລະບົບ",
+        "email": "ອີເມວ",
+        "password": "ລະຫັດຜ່ານ",
+        "confirmPassword": "ຢືນຢັນລະຫັດຜ່ານ",
+        "name": "ຊື່",
+        "forgotPassword": "ລືມລະຫັດຜ່ານ?",
+        "noAccount": "ບໍ່ມີບັນຊີບໍ?",
+        "hasAccount": "ມີບັນຊີແລ້ວບໍ?",
+        "signUp": "ສະໝັກ",
+        "signIn": "ເຂົ້າສູ່ລະບົບ"
+    },
+    "home": {
+        "title": "ຍິນດີຕ້ອນຮັບສູ່ Template React",
+        "subtitle": "ແມ່ແບບແອັບພລິເຄຊັນ full-stack ທັນສະໄໝ ກັບ React + GoFiber",
+        "getStarted": "ເລີ່ມຕົ້ນ",
+        "learnMore": "ຮຽນຮູ້ເພີ່ມ",
+        "features": {
+            "title": "ຄຸນສົມບັດ",
+            "react": {
+                "title": "React 18+",
+                "description": "ສ້າງດ້ວຍຄຸນສົມບັດ React ລ່າສຸດ ແລະ TypeScript"
+            },
+            "gofiber": {
+                "title": "GoFiber Backend",
+                "description": "API ໄວ ແລະ ມີປະສິດທິພາບ ກັບ GoFiber framework"
+            },
+            "mongodb": {
+                "title": "MongoDB",
+                "description": "ຖານຂໍ້ມູນ NoSQL ທີ່ຍືດຫຍຸ່ນສຳລັບແອັບທັນສະໄໝ"
+            },
+            "docker": {
+                "title": "Docker Ready",
+                "description": "ການນຳໃຊ້ containerized ກັບ Docker Compose"
+            },
+            "i18n": {
+                "title": "ຫຼາຍພາສາ",
+                "description": "ຮອງຮັບການແປພາສາໃນຕົວ"
+            },
+            "theme": {
+                "title": "ປ່ຽນຮູບແບບ",
+                "description": "ຮອງຮັບໂໝດສະຫວ່າງ ແລະ ມືດ"
+            }
+        }
+    },
+    "dashboard": {
+        "title": "ແຜງຄວບຄຸມ",
+        "welcome": "ຍິນດີຕ້ອນຮັບກັບມາ",
+        "stats": {
+            "users": "ຜູ້ໃຊ້ທັງໝົດ",
+            "revenue": "ລາຍຮັບ",
+            "orders": "ຄຳສັ່ງ",
+            "growth": "ການເຕີບໂຕ"
+        }
+    },
+    "users": {
+        "title": "ຜູ້ໃຊ້",
+        "add": "ເພີ່ມຜູ້ໃຊ້",
+        "edit": "ແກ້ໄຂຜູ້ໃຊ້",
+        "delete": "ລຶບຜູ້ໃຊ້",
+        "search": "ຄົ້ນຫາຜູ້ໃຊ້...",
+        "noUsers": "ບໍ່ພົບຜູ້ໃຊ້",
+        "columns": {
+            "name": "ຊື່",
+            "email": "ອີເມວ",
+            "role": "ບົດບາດ",
+            "status": "ສະຖານະ",
+            "actions": "ການກະທຳ"
+        }
+    },
+    "settings": {
+        "title": "ການຕັ້ງຄ່າ",
+        "general": "ທົ່ວໄປ",
+        "appearance": "ຮູບລັກສະນະ",
+        "language": "ພາສາ",
+        "notifications": "ການແຈ້ງເຕືອນ",
+        "security": "ຄວາມປອດໄພ"
+    },
+    "common": {
+        "loading": "ກຳລັງໂຫລດ...",
+        "save": "ບັນທຶກ",
+        "cancel": "ຍົກເລີກ",
+        "delete": "ລຶບ",
+        "edit": "ແກ້ໄຂ",
+        "create": "ສ້າງ",
+        "search": "ຄົ້ນຫາ",
+        "filter": "ກັ່ນຕອງ",
+        "export": "ສົ່ງອອກ",
+        "import": "ນຳເຂົ້າ",
+        "actions": "ການກະທຳ",
+        "confirm": "ຢືນຢັນ",
+        "success": "ສຳເລັດ",
+        "error": "ຜິດພາດ",
+        "warning": "ຄຳເຕືອນ",
+        "info": "ຂໍ້ມູນ"
+    },
+    "errors": {
+        "required": "ຊ່ອງນີ້ຕ້ອງການ",
+        "invalidEmail": "ກະລຸນາໃສ່ອີເມວທີ່ຖືກຕ້ອງ",
+        "minLength": "ຕ້ອງມີຢ່າງໜ້ອຍ {{min}} ຕົວອັກສອນ",
+        "maxLength": "ຕ້ອງມີບໍ່ເກີນ {{max}} ຕົວອັກສອນ",
+        "passwordMismatch": "ລະຫັດຜ່ານບໍ່ກົງກັນ",
+        "somethingWentWrong": "ມີບາງຢ່າງຜິດພາດ",
+        "networkError": "ຂໍ້ຜິດພາດເຄືອຂ່າຍ. ກະລຸນາລອງໃໝ່."
+    }
+}
