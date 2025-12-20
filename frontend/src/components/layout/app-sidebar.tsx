@@ -13,7 +13,7 @@ import { NavProjects } from "./nav-projects"
 import { NavUser } from "./nav-user"
 import { sidebarData } from "./sidebar-data"
 
-interface AppSidebarProps extends React.ComponentProps<typeof Sidebar> {}
+type AppSidebarProps = React.ComponentProps<typeof Sidebar>
 
 export function AppSidebar({ ...props }: AppSidebarProps) {
   return (
