@@ -14,7 +14,13 @@
     "sidebar": {
         "toggle": "ປ່ຽນແຖບດ້ານຂ້າງ",
         "collapse": "ຫຍໍ້",
-        "expand": "ຂະຫຍາຍ"
+        "expand": "ຂະຫຍາຍ",
+        "home": "ໜ້າຫຼັກ",
+        "dashboard": "ແຜງຄວບຄຸມ",
+        "users": "ຜູ້ໃຊ້",
+        "settings": "ການຕັ້ງຄ່າ",
+        "logout": "ອອກຈາກລະບົບ",
+        "navigation": "ການນຳທາງ"
     },
     "theme": {
         "light": "ສະຫວ່າງ",

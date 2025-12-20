@@ -14,7 +14,13 @@
     "sidebar": {
         "toggle": "Toggle Sidebar",
         "collapse": "Collapse",
-        "expand": "Expand"
+        "expand": "Expand",
+        "home": "Home",
+        "dashboard": "Dashboard",
+        "users": "Users",
+        "settings": "Settings",
+        "logout": "Logout",
+        "navigation": "Navigation"
     },
     "theme": {
         "light": "Light",
